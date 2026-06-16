@@ -1,5 +1,5 @@
 altair
 pandas
 streamlit
-PyJWT[crypto]==2.9.0
+PyJWT[crypto]==2.13.0
 requests==2.32.3
